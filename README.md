@@ -9,12 +9,19 @@ Meu objetivo com este GitHub é compartilhar projetos que demonstrem como o ADVP
 ## O que você encontrará aqui
 
 ✔ APIs REST em ADVPL
+
 ✔ Integrações com sistemas externos
+
 ✔ Componentes reutilizáveis
+
 ✔ Geração de documentos (HTML, PDF)
+
 ✔ Assinatura eletrônica
+
 ✔ Frameworks e bibliotecas
+
 ✔ Ferramentas para desenvolvedores Protheus
+
 ✔ Exemplos de boas práticas
 
 ---
